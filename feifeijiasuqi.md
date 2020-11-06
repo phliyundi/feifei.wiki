@@ -1,4 +1,8 @@
-备用网址：[注册地址](http://admin8.ffjsq.cc:54321/auth/signup.html)------[登陆地址](http://admin8.ffjsq.cc:54321/auth/login.html)
+备用网址：
+
+[注册地址](http://admin8.ffjsq.cc:54321/auth/signup.html)
+
+[登陆地址](http://admin8.ffjsq.cc:54321/auth/login.html)
 
 [PC客户端下载](http://down.huanbeng.top:51111/feifei-2.9.0.0.zip)
 
