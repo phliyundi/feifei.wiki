@@ -16,9 +16,9 @@ IOS需使用海外的苹果ID账号
 
 [如何切换和获取海外的苹果ID？火币提供的教程参考](https://m.huobi.com/zh-cn/download/appstoreGuide/)
 
-[IOS客户端Potatso免费版](https://apps.apple.com/us/app/potatso-lite/id1239860606)
+[IOS客户端Potatso免费版下载](https://apps.apple.com/us/app/potatso-lite/id1239860606)
 
-[IOS客户端Shadowrocket](https://itunes.apple.com/us/app/shadowrocket/id932747118)
+[IOS客户端Shadowrocket下载](https://itunes.apple.com/us/app/shadowrocket/id932747118)
 
 #客服中心
 
