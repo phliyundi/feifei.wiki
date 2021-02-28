@@ -1,32 +1,32 @@
 ### 飞飞注册和登陆地址   
 
-[注册地址](http://admin8.ffjsq.cc:54321/auth/signup.html)http://admin8.ffjsq.cc:54321/auth/signup.html 若无法点开，复制到浏览器打开即可
+[注册地址](http://admin8.ffjsq.cc:54321/auth/signup.html):http://admin8.ffjsq.cc:54321/auth/signup.html 若无法点开，复制到浏览器打开即可
 
-[登陆地址](http://admin8.ffjsq.cc:54321/auth/login.html)http://admin8.ffjsq.cc:54321/auth/login.html 若无法点开，复制到浏览器打开即可
+[登陆地址](http://admin8.ffjsq.cc:54321/auth/login.html):http://admin8.ffjsq.cc:54321/auth/login.html 若无法点开，复制到浏览器打开即可
 
 ### 客户端下载   
 
-[PC客户端下载](http://down.huanbeng.top:51111/feifei-2.9.0.0.zip) http://down.huanbeng.top:51111/feifei-2.9.0.0.zip 若无法点开，复制到浏览器打开即可
+[PC客户端下载](http://down.huanbeng.top:51111/feifei-2.9.0.0.zip):http://down.huanbeng.top:51111/feifei-2.9.0.0.zip 若无法点开，复制到浏览器打开即可
 
-[安卓客户端下载](http://down.huanbeng.top:51111/feifei_6.6.9.apk) http://down.huanbeng.top:51111/feifei_6.6.9.apk 若无法点开，复制到浏览器打开即可
+[安卓客户端下载](http://down.huanbeng.top:51111/feifei_6.6.9.apk) :http://down.huanbeng.top:51111/feifei_6.6.9.apk 若无法点开，复制到浏览器打开即可
 
-[MAC客户端下载](http://down.huanbeng.top:51111/feifei_3.7.1.dmg) http://down.huanbeng.top:51111/feifei_3.7.1.dmg  若无法点开，复制到浏览器打开即可
+[MAC客户端下载](http://down.huanbeng.top:51111/feifei_3.7.1.dmg): http://down.huanbeng.top:51111/feifei_3.7.1.dmg  若无法点开，复制到浏览器打开即可
  
 ### 苹果客户端下载及其一些问题  
 
 IOS需使用海外的苹果ID账号
 
-[如何切换和获取海外的苹果ID？币安提供的教程参考](https://www.binance.com/cn/downloadTips) https://www.binance.com/cn/downloadTips  若无法点开，复制到浏览器打开即可
+[如何切换和获取海外的苹果ID？币安提供的教程参考](https://www.binance.com/cn/downloadTips) :https://www.binance.com/cn/downloadTips  若无法点开，复制到浏览器打开即可
 
-[如何切换和获取海外的苹果ID？火币提供的教程参考](https://m.huobi.com/zh-cn/download/appstoreGuide/) https://m.huobi.com/zh-cn/download/appstoreGuide/  若无法点开，复制到浏览器打开即可
+[如何切换和获取海外的苹果ID？火币提供的教程参考](https://m.huobi.com/zh-cn/download/appstoreGuide/): https://m.huobi.com/zh-cn/download/appstoreGuide/  若无法点开，复制到浏览器打开即可
 
-[IOS客户端Potatso免费版下载](https://apps.apple.com/us/app/potatso-lite/id1239860606) https://apps.apple.com/us/app/potatso-lite/id1239860606  若无法点开，复制到浏览器打开即可
+[IOS客户端Potatso免费版下载](https://apps.apple.com/us/app/potatso-lite/id1239860606) :https://apps.apple.com/us/app/potatso-lite/id1239860606  若无法点开，复制到浏览器打开即可
 
-[IOS客户端Shadowrocket下载](https://itunes.apple.com/us/app/shadowrocket/id932747118) https://itunes.apple.com/us/app/shadowrocket/id932747118  若无法点开，复制到浏览器打开即可
+[IOS客户端Shadowrocket下载](https://itunes.apple.com/us/app/shadowrocket/id932747118): https://itunes.apple.com/us/app/shadowrocket/id932747118  若无法点开，复制到浏览器打开即可
 
 ### 客服中心
 
-[联系客服](https://direct.lc.chat/11920539/) https://direct.lc.chat/11920539/  若无法点开，复制到浏览器打开即可
+[联系客服](https://direct.lc.chat/11920539/): https://direct.lc.chat/11920539/  若无法点开，复制到浏览器打开即可
 
 ### 帮助中心
 
