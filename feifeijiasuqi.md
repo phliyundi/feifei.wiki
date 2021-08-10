@@ -26,7 +26,7 @@ IOS需使用海外的苹果ID账号
 
 ### 客服中心
 
-[联系客服](https://direct.lc.chat/11920539/): https://direct.lc.chat/11920539/  若无法点开，复制到浏览器打开即可
+[联系客服](https://tawk.to/chat/60a7b24eb1d5182476bb32b7/1f67h11ga): https://tawk.to/chat/60a7b24eb1d5182476bb32b7/1f67h11ga  若无法点开，复制到浏览器打开即可
 
 ### 帮助中心
 
